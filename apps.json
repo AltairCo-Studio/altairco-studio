@@ -1,0 +1,76 @@
+{
+  "banner": {
+    "show": true,
+    "label": "New",
+    "text": "MacMatrix is here. Launch offer: 50% off with code LAUNCH50",
+    "link": "https://altairco-studio.github.io/MacMatrix/"
+  },
+  "apps": [
+    {
+      "id": "macmatrix",
+      "name": "MacMatrix",
+      "status": "live",
+      "badge": "Out now",
+      "platforms": "macOS + Android",
+      "description": "Your Android phone, right on your Mac. Mirror the screen, control it with your mouse and keyboard, and move files between devices in a tap.",
+      "features": [
+        "Native macOS app, rendered on the GPU",
+        "BubbleDrop file sharing between phone and Mac",
+        "Free trial, then Pro or Max plans"
+      ],
+      "link": "https://altairco-studio.github.io/MacMatrix/",
+      "button": "Visit MacMatrix",
+      "note": "50% off with LAUNCH50",
+      "color": "#FF9A8A",
+      "icon": "macmatrix"
+    },
+    {
+      "id": "paperless",
+      "name": "Paperless",
+      "status": "soon",
+      "badge": "",
+      "platforms": "Web + Android",
+      "description": "Snap a receipt and your spending tracks itself. A simple expense tracker for people who are tired of shoeboxes full of paper.",
+      "features": [
+        "Scan receipts from your phone or browser",
+        "Export to Excel or PDF in any currency",
+        "Free, Pro and Max plans"
+      ],
+      "link": "https://devaltair05.github.io/paperless-app-web/",
+      "button": "Visit Paperless",
+      "note": "",
+      "color": "#9D93FF",
+      "icon": "paperless"
+    }
+  ],
+  "updates": [
+    {
+      "date": "November 2026",
+      "tag": "MacMatrix",
+      "title": "MacMatrix is out",
+      "text": "Mirror and control your Android phone from your Mac. Try it free, and get 50% off with LAUNCH50.",
+      "link": "https://altairco-studio.github.io/MacMatrix/",
+      "color": "#FF9A8A"
+    },
+    {
+      "date": "Coming soon",
+      "tag": "Paperless",
+      "title": "Paperless is next",
+      "text": "Our receipt scanning expense tracker for web and Android is getting ready for launch.",
+      "link": "https://devaltair05.github.io/paperless-app-web/",
+      "color": "#9D93FF"
+    },
+    {
+      "date": "November 2026",
+      "tag": "Studio",
+      "title": "Say hello to AltairCo Studio",
+      "text": "One home for every app we make. New apps will show up here first.",
+      "link": "#about",
+      "color": "#CFCADF"
+    }
+  ],
+  "contact": {
+    "email": "altairco.dev@gmail.com",
+    "github": "https://github.com/AltairCo-Studio"
+  }
+}
