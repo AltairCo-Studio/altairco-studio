@@ -41,9 +41,35 @@
       "note": "",
       "color": "#9D93FF",
       "icon": "paperless"
+    },
+    {
+      "id": "winbox",
+      "name": "WinBox",
+      "status": "soon",
+      "badge": "",
+      "platforms": "macOS",
+      "description": "Run Windows apps and games on your Mac, no Windows needed. Pick an app and WinBox sets everything up for you.",
+      "features": [
+        "One click installs, everything set up for you",
+        "Gets the latest version that works on Mac",
+        "Free to use"
+      ],
+      "link": "",
+      "button": "Visit WinBox",
+      "note": "",
+      "color": "#A994FF",
+      "icon": "winbox"
     }
   ],
   "updates": [
+    {
+      "date": "Coming soon",
+      "tag": "WinBox",
+      "title": "WinBox is on the way",
+      "text": "Windows apps and games on your Mac, for free. More soon.",
+      "link": "#apps",
+      "color": "#A994FF"
+    },
     {
       "date": "November 2026",
       "tag": "MacMatrix",

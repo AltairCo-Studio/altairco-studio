@@ -17,6 +17,12 @@
   var ICONS = {
     macmatrix: '<rect x="10" y="18" width="26" height="26" rx="5" transform="rotate(45 23 31)" fill="#7A6CF0"></rect><rect x="26" y="18" width="26" height="26" rx="5" transform="rotate(45 39 31)" fill="#FF7A66" opacity="0.92"></rect>',
     paperless: '<rect width="64" height="64" rx="16" fill="#2A2340"></rect><path d="M22 16h20v32l-4-3-3 3-3-3-3 3-3-3-4 3z" fill="none" stroke="#9D93FF" stroke-width="2.4" stroke-linejoin="round"></path><path d="M27 25h10M27 31h10M27 37h6" stroke="#9D93FF" stroke-width="2.4" stroke-linecap="round"></path>',
+    winbox: '<defs><linearGradient id="wbIconG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"></stop><stop offset="1" stop-color="#583CC8"></stop></linearGradient></defs>' +
+      '<rect width="64" height="64" rx="15" fill="url(#wbIconG)"></rect>' +
+      '<path d="M32 14.5L47.5 22.5L32 30.5L16.5 22.5Z" fill="#FFFFFF"></path>' +
+      '<path d="M15.5 25L30.5 32.8V49.5L15.5 41.7Z" fill="#FFFFFF" opacity="0.94"></path>' +
+      '<path d="M33.5 32.8L48.5 25V41.7L33.5 49.5Z" fill="#FFFFFF" opacity="0.82"></path>' +
+      '<path d="M24.2 18.5L39.8 26.5V31.5" fill="none" stroke="#6A4BE6" stroke-width="2.6" stroke-linejoin="round"></path>',
     star: '<rect width="64" height="64" rx="16" fill="#2A2340"></rect><path d="M32 14C33 26 38 31 50 32C38 33 33 38 32 50C31 38 26 33 14 32C26 31 31 26 32 14Z" fill="#9D93FF"></path>'
   };
   var icon = function (app) {
